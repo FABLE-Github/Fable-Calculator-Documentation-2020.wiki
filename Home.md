@@ -1,9 +1,11 @@
-# FABLE Calculator Documentation
-# 2020 update
+> > # FABLE Calculator Documentation
+> > # 2020 update
 
-## December 2020
-## Aline Mosnier, Liviu Penescu, Katya Perez-Guzman, Jan Steinhauser, Marcus Thomson, Clara Douzal, Jordan Poncet
-## IIASA/SDSN
+> > ## December 2020
+> > ## Aline Mosnier, Liviu Penescu, Katya Perez-Guzman, Jan Steinhauser, Marcus Thomson, Clara Douzal, Jordan Poncet
+> > ## IIASA/SDSN
+
+***
 
 ### Acknowledgements
 
