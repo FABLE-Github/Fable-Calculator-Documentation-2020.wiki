@@ -2,7 +2,7 @@
 
 ## 3. Scenarios
 
-1.- What is a parameter?
+### 1.- What is a parameter?
 
 a) A combination of scenarios that represents the coherent development of a system along a certain trajectory
 
@@ -14,7 +14,7 @@ d) A constant in model simulations except when it is changed for a specific scen
 
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
 
-2.- What is a variable?
+**2.- What is a variable?**
 
 a) A combination of scenarios that represents the coherent development of a system along a certain trajectory
 
