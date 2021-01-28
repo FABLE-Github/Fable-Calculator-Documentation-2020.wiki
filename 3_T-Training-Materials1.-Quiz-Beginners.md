@@ -14,7 +14,7 @@ d) A constant in model simulations except when it is changed for a specific scen
 
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
 
-**2.- What is a variable?**
+### 2.- What is a variable?
 
 a) A combination of scenarios that represents the coherent development of a system along a certain trajectory
 
@@ -26,7 +26,7 @@ d) A constant in model simulations except when it is changed for a specific scen
 
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
 
-3.- What is a scenario?
+### 3.- What is a scenario?
 
 a) A combination of scenarios that represents the coherent development of a system along a certain trajectory
 
@@ -38,7 +38,7 @@ d) A constant in model simulations except when it is changed for a specific scen
 
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
 
-4.- What is pathway?
+### 4.- What is pathway?
 
 a) A combination of scenarios that represents the coherent development of a system along a certain trajectory
 
@@ -50,7 +50,7 @@ d) A constant in model simulations except when it is changed for a specific scen
 
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
 
-5.- What are assumptions?
+### 5.- What are assumptions?
 
 a) A combination of scenarios that represents the coherent development of a system along a certain trajectory
 
@@ -62,7 +62,7 @@ d) A constant in model simulations except when it is changed for a specific scen
 
 e) A model state which results from the model’s computations (i.e. the modeler does not decide on its value before the model is run) - this is an outcome of the model
 
-6.- If the targeted food consumption of your calculator is 2,200 kcal/cap/day and the food waste at the household level represents 30%, the total market supply needs to correspond to an average consumption level of how many kcal/cap/day?
+### 6.- If the targeted food consumption of your calculator is 2,200 kcal/cap/day and the food waste at the household level represents 30%, the total market supply needs to correspond to an average consumption level of how many kcal/cap/day?
 
 a) 2,200
 
@@ -74,7 +74,7 @@ d) 2,777
 
 e) 2,500
 
-7.- Which of the following is true regarding how the FABLE Calculator models imports and exports?
+### 7.- Which of the following is true regarding how the FABLE Calculator models imports and exports?
 
 a) Imports are computed based on total consumption (endogenous), while exports are exogenous
 
@@ -86,7 +86,7 @@ d) Exports are endogenous and expressed in 1000 tons because the determinants of
 
 e) Exports are endogenous while imports are exogenous
 
-8.- How are the High and Low productivity growth scenarios different?
+### 8.- How are the High and Low productivity growth scenarios different?
 
 a) They are the same, except for the High productivity growth scenario, the historical growth rate is multiplied by -0.5 if the historical growth rate was negative, whereas in the Low productivity growth scenario, the historical growth rate will be multiplied by -1 if it was negative
 
