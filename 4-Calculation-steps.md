@@ -23,3 +23,8 @@ defined in next steps.
 
 ![Figure 6. Sequence of the calculation steps in the FABLE Calculator](https://user-images.githubusercontent.com/77288857/106174416-4e808900-6195-11eb-8148-2bb4360727b4.png)
 
+[Next Page](https://github.com/FABLE-Github/Fable-Calculator-Documentation-2020/wiki/4.1-Step-1:-computation-of-the-targeted-human-demand)
+
+[Table of Contents](https://github.com/FABLE-Github/Fable-Calculator-Documentation-2020/wiki/0.-Table-of-Contents) 
+
+
