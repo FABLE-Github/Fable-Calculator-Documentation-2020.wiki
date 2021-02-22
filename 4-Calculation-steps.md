@@ -19,7 +19,7 @@ In each calculation worksheet, there are several tables which use data input and
 results from previous steps and which themselves can be referenced in the formulas of the tables
 defined in next steps.
 
-## Figure 6. Sequence of the calculation steps in the FABLE Calculator
+### Figure 6. Sequence of the calculation steps in the FABLE Calculator
 
 ![Figure 6. Sequence of the calculation steps in the FABLE Calculator](https://user-images.githubusercontent.com/77288857/106174416-4e808900-6195-11eb-8148-2bb4360727b4.png)
 
