@@ -7,3 +7,7 @@ agriculture; the share of total land area used for biodiversity conservation, th
 where natural processes predominate, and the share of each land cover type within protected
 areas; water footprint from crops and livestock production. This list of computed indicators will
 be expanded in the future.
+
+[Next Page](https://github.com/FABLE-Github/Fable-Calculator-Documentation-2020/wiki/5.1-Food)
+
+[Table of Contents](https://github.com/FABLE-Github/Fable-Calculator-Documentation-2020/wiki/0.-Table-of-Contents) 
