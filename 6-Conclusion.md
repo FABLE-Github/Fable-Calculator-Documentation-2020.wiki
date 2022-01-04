@@ -19,3 +19,6 @@ GitHub in order to facilitate navigation across the document. We also acknowledg
 documentation does not provide sufficient guidance on many aspects. This will be the focus of
 dedicated, additional online training materials.
 
+[Next Page](https://github.com/FABLE-Github/Fable-Calculator-Documentation-2020/wiki/References)
+
+[Table of Contents](https://github.com/FABLE-Github/Fable-Calculator-Documentation-2020/wiki/0.-Table-of-Contents) 
