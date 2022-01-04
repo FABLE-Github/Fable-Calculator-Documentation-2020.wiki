@@ -11,7 +11,7 @@ send an email to info.fable@unsdsn.org.
 All users are welcome to report problems and suggestions for improvements to the forum
 dedicated to the FABLE Calculator or send an email to info.fable@unsdsn.org. You can also visit
 the [FABLE page](https://www.foodandlandusecoalition.org/fable/) on the FOLU website for more information on the FABLE Consortium, as well as
-the FABLE Calculator training website where you can find more training materials and the latest
+the FABLE Calculator [training website](https://www.abstract-landscapes.com/fable-calculator) where you can find more training materials and the latest
 updates of the Calculator.
 
 An online version of the FABLE Calculator documentation is currently under development on
