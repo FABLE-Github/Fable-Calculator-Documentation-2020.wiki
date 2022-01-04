@@ -14,9 +14,7 @@ the [FABLE page](https://www.foodandlandusecoalition.org/fable/) on the FOLU web
 the FABLE Calculator [training website](https://www.abstract-landscapes.com/fable-calculator) where you can find more training materials and the latest
 updates of the Calculator.
 
-An online version of the FABLE Calculator documentation is currently under development on
-GitHub in order to facilitate navigation across the document. We also acknowledge that this
-documentation does not provide sufficient guidance on many aspects. This will be the focus of
+We acknowledge that this documentation does not provide sufficient guidance on many aspects. This will be the focus of
 dedicated, additional online training materials.
 
 [Next Page](https://github.com/FABLE-Github/Fable-Calculator-Documentation-2020/wiki/References)
